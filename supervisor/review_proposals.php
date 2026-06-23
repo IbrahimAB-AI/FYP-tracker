@@ -345,7 +345,7 @@ require_once __DIR__ . '/../includes/navbar.php';
                 </td>
                 <td><?= renderStatusBadge($project['status']) ?></td>
                 <td style="min-width:120px;">
-                  <div style="display:flex;align-items:center;gap:var(--sp-2);">
+                  <div style="display:flex;align-items:center;gap:var(--sp-0.5);">
                     <div class="progress" style="flex:1;" data-progress="<?= $pct ?>">
                       <div class="progress-bar" style="width:0%;"></div>
                     </div>

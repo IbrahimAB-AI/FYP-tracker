@@ -559,7 +559,7 @@ html.dark-mode .footer a:hover{color:var(--au400)}
   <div class="si">
     <div class="stats-grid">
       <div class="stat-item reveal"><div class="stat-val"><span class="gold">3</span></div><div class="stat-lbl">User Roles<br>Student &middot; Supervisor &middot; Admin</div></div>
-      <div class="stat-item reveal reveal-d1"><div class="stat-val">8</div><div class="stat-lbl">Core Modules<br>Fully Functional</div></div>
+      <div class="stat-item reveal reveal-d1"><div class="stat-val">5</div><div class="stat-lbl">Core Modules<br>Fully Functional</div></div>
       <div class="stat-item reveal reveal-d2"><div class="stat-val"><span class="gold">100%</span></div><div class="stat-lbl">Web-Based<br>No Installation Required</div></div>
       <div class="stat-item reveal reveal-d3"><div class="stat-val">0</div><div class="stat-lbl">Paper Forms<br>Fully Digitalised</div></div>
     </div>

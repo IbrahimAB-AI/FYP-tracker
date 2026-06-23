@@ -23,7 +23,7 @@
   --surface-divider:  #e9ecef;
 
   /* Sidebar surfaces */
-  --sidebar-bg:       #034852;
+  --sidebar-bg:       #032c29;
   --sidebar-hover:    rgba(255,255,255,0.06);
   --sidebar-active:   rgba(255,255,255,0.10);
   --sidebar-border:   rgba(255,255,255,0.08);
@@ -149,8 +149,8 @@
 
 /* ── 2. DESIGN TOKENS — DARK MODE ───────────────────────────────────────── */
 [data-theme="dark"] {
-  --surface-base:     #0f1517;
-  --surface-raised:   #161b22;
+  --surface-base:     #037566;
+  --surface-raised:   #033632;
   --surface-overlay:  #1c2128;
   --surface-sunken:   #0d1117;
   --surface-border:   #30363d;
@@ -172,7 +172,7 @@
   --color-info-text:      #93c5fd;
 
   /* Status badges — dark recalibration */
-  --status-pending-bg:      rgba(245,158,11,0.12);
+  --status-pending-bg:      rgba(4, 48, 33, 0.863);
   --status-pending-text:    #fcd34d;
   --status-approved-bg:     rgba(16,185,129,0.12);
   --status-approved-text:   #6ee7b7;
@@ -1701,9 +1701,11 @@ select.form-control {
 
   /* skill: adaptive-navigation — hide sidebar nav on mobile
      (bottom bar replaces it as primary nav) */
-  .sidebar-nav,
-  .sidebar-footer {
+  .sidebar-nav {
     display: none;
+  }
+  .sidebar-footer {
+    display: flex;
   }
 
   /* Keep sidebar visible but only for secondary/utility use */

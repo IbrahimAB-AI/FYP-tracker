@@ -72,34 +72,41 @@ require_once __DIR__ . '/../includes/navbar.php';
 
         <div style="margin-bottom:1.5rem;">
             <h1 style="font-family:'DM Serif Display',serif; font-size:1.55rem; color:var(--green-deep);">
-                Good day, <?= e(explode(' ', $_SESSION['full_name'])[0]) ?> 👋
+                Good day, <?= e(explode(' ', $_SESSION['full_name'])[0]) ?>
             </h1>
             <p style="color:var(--text-muted); font-size:0.875rem;">Here's a summary of your supervision workload.</p>
         </div>
 
         <div class="stats-grid">
             <div class="stat-card">
-                <div class="stat-icon">👥</div>
-                <div class="stat-value"><?= $totalStudents ?></div>
+                <div class="stat-icon-wrap" aria-hidden="true">
+                    <i data-lucide="users" width="18" height="18"></i>
+                </div>
+                <div class="stat-value tabular"><?= $totalStudents ?></div>
                 <div class="stat-label">Assigned Students</div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon">📋</div>
-                <div class="stat-value"><?= $pendingCount ?></div>
+                <div class="stat-icon-wrap" aria-hidden="true">
+                    <i data-lucide="file-text" width="18" height="18"></i>
+                </div>
+                <div class="stat-value tabular"><?= $pendingCount ?></div>
                 <div class="stat-label">Pending Reviews</div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon">🔄</div>
-                <div class="stat-value"><?= $activeCount ?></div>
+                <div class="stat-icon-wrap" aria-hidden="true">
+                    <i data-lucide="loader-2" width="18" height="18"></i>
+                </div>
+                <div class="stat-value tabular"><?= $activeCount ?></div>
                 <div class="stat-label">Active Projects</div>
             </div>
             <div class="stat-card">
-                <div class="stat-icon">📅</div>
-                <div class="stat-value"><?= $meetingCount ?></div>
+                <div class="stat-icon-wrap" aria-hidden="true">
+                    <i data-lucide="calendar" width="18" height="18"></i>
+                </div>
+                <div class="stat-value tabular"><?= $meetingCount ?></div>
                 <div class="stat-label">Upcoming Meetings</div>
             </div>
         </div>
-
         <?php if ($pendingCount > 0): ?>
         <div class="flash-message flash-warning" style="margin-bottom:1.25rem;">
             <span class="flash-icon">⚠</span>
@@ -136,8 +143,8 @@ require_once __DIR__ . '/../includes/navbar.php';
                             <td style="font-size:0.8rem; color:var(--text-muted);"><?= e($s['matric_number']) ?></td>
                             <td style="max-width:220px; font-size:0.85rem;"><?= e(mb_strimwidth($s['project_title'] ?? '—', 0, 60, '…')) ?></td>
                             <td><span class="badge badge-<?= e(str_replace('_','-',$s['status'])) ?>"><?= e(ucfirst(str_replace('_',' ',$s['status']))) ?></span></td>
-                            <td style="min-width:120px;">
-                                <div style="display:flex; align-items:center; gap:0.5rem;">
+                            <td style="min-width:120px; vertical-align:middle;">
+                                <div style="display:flex; align-items:center; gap:0.5rem; height:100%">
                                     <div class="progress-bar" style="flex:1;">
                                         <div class="progress-fill" style="width:<?= $pct ?>%;"></div>
                                     </div>
